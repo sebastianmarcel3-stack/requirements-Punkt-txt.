@@ -1,2 +1,2 @@
-# requirements-Punkt-txt.
-'python-telegram-bot gleich gleich20.8'
+requirements Punkt
+python telegrambot gleich gleich208
